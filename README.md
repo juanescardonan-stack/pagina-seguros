@@ -22,7 +22,7 @@ Sitio estático: solo HTML y CSS, sin compilación ni dependencias. Tiene 22 pá
 | `img/`, `favicon.ico` | Imágenes e íconos de pestaña |
 | `sitemap.xml`, `robots.txt` | Archivos para buscadores |
 | `404.html` | Página de error |
-| `CNAME`, `.nojekyll` | Configuración de GitHub Pages |
+| `CNAME`, `.nojekyll` | Configuración de GitHub Pages (no borrar) |
 | `licencias/` | Licencia de los íconos |
 | `.htaccess` | Solo sirve en servidores Apache; GitHub Pages no lo usa |
 
@@ -37,12 +37,6 @@ git push
 ```
 
 Normalmente el sitio se actualiza uno o dos minutos después del `push`.
-
-## Dominio
-
-- La dirección principal es `www.jceseguros.com.co`; `jceseguros.com.co` redirige a ella.
-- El archivo `CNAME` le indica el dominio a GitHub Pages. No hay que borrarlo.
-- En GoDaddy hay cuatro registros A en `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) y un CNAME `www` que apunta a `juanescardonan-stack.github.io`.
 
 ## Buscadores
 
