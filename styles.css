@@ -84,7 +84,7 @@ nav.main .sub a{color:var(--navy-d);display:block;padding:10px 12px}nav.main .su
 table{border-collapse:collapse;width:100%;min-width:640px;font-size:.95rem}
 th,td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 thead th{background:var(--navy);color:#fff}tbody th{background:var(--bg);width:22%;color:var(--navy-d)}tr:last-child th,tr:last-child td{border-bottom:0}
-img.mascot{border-radius:0;box-shadow:none;max-width:420px;margin:0 auto;filter:drop-shadow(0 14px 24px rgba(3,43,114,.25))}
+img.mascot{border-radius:0;box-shadow:none;max-width:min(420px,100%);margin:0 auto;filter:drop-shadow(0 14px 24px rgba(3,43,114,.25))}
 .logo-card{background:linear-gradient(160deg,var(--navy-d),var(--navy));border-radius:22px;padding:34px;box-shadow:0 14px 40px rgba(3,43,114,.18)}
 .logo-card img{box-shadow:none;border-radius:0;margin:0 auto}
 .brand img{border-radius:0;height:56px;width:auto}
@@ -167,4 +167,4 @@ table{table-layout:auto}
 .sura-sep{margin-left:14px;margin-right:14px}.sura-h{margin-right:auto}.brand{margin-right:0}
 .split img.mascot,.split img.sura-b,img.sura-b,img.sura-f,img.sura-h,img.mascot{box-shadow:none!important;border-radius:0!important;background:none!important}img.mascot{filter:drop-shadow(0 14px 24px rgba(3,43,114,.25))}
 
-.sede .split img{border-radius:22px;box-shadow:0 24px 54px rgba(3,43,114,.28);max-width:460px;margin:0 auto}.sede .tag{display:inline-block;background:var(--lime,#e0ea00);color:#0b1f4d;font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px;margin-bottom:10px}
+.sede .split img{border-radius:22px;box-shadow:0 24px 54px rgba(3,43,114,.28);max-width:min(460px,100%);margin:0 auto}.sede .tag{display:inline-block;background:var(--lime,#e0ea00);color:#0b1f4d;font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px;margin-bottom:10px}
